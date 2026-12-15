@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Name | Hospitality Professional</title>
+  <meta name="description" content="Digital business card and homepage for Your Name, hospitality professional.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a class="logo" href="#top">Your Name</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav id="mainNav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <h1 id="hero-title">Great service, remembered.</h1>
+        <p class="lead">
+          Hi, I'm Your Name. I help guests feel welcome from the first hello
+          to the last goodbye. Scan my card or get in touch below.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:you@example.com">Email me</a>
+          <button class="btn secondary" id="copyEmail" type="button" data-email="you@example.com">Copy my email</button>
+        </div>
+        <p class="status" id="copyStatus" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="card-wrap">
+        <div class="biz-card" aria-label="Business card preview">
+          <div>
+            <div class="name">Your Name</div>
+            <div class="role">Your Job Title</div>
+          </div>
+          <div class="details">
+            you@example.com<br>
+            (555) 123-4567<br>
+            Memphis, TN
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT + CONTACT -->
+    <section class="info">
+      <div class="info-inner">
+        <div id="about">
+          <h2>About me</h2>
+          <p>
+            Write two or three sentences here about your experience, your
+            strengths, and what you want to do next in the service industry.
+          </p>
+        </div>
+        <div id="contact">
+          <h2>Contact</h2>
+          <ul>
+            <li>Email: <a href="mailto:you@example.com">you@example.com</a></li>
+            <li>Phone: <a href="tel:+15551234567">(555) 123-4567</a></li>
+            <li>Location: Memphis, TN</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year">2026</span> Your Name</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
