@@ -8,7 +8,7 @@ menuToggle.addEventListener("click", () => {
 });
 
 // Close the menu after choosing a link
-mainNav.querySelectorAll("a").forEach((link) => {
+mainNav?.querySelectorAll("a").forEach((link) => {
   link.addEventListener("click", () => {
     mainNav.classList.remove("open");
     menuToggle.setAttribute("aria-expanded", "false");
@@ -19,7 +19,7 @@ mainNav.querySelectorAll("a").forEach((link) => {
 const copyBtn = document.getElementById("copyEmail");
 const copyStatus = document.getElementById("copyStatus");
 
-copyBtn.addEventListener("click", async () => {
+copyBtn?.addEventListener("click", async () => {
   const email = copyBtn.dataset.email;
   try {
     await navigator.clipboard.writeText(email);
